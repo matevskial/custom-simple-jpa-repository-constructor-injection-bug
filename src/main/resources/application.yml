@@ -1,0 +1,12 @@
+server.port: 8081
+spring:
+  application:
+    name: custom-simple-jpa-repository-constructor-injection-bug
+  datasource:
+    url: jdbc:h2:mem:bootapp;DB_CLOSE_DELAY=-1
+    username: sa
+    password: sa
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: create
